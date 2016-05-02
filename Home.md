@@ -4,12 +4,12 @@ Welcome to the gadsu wiki!
 
 ## Requirements
 
-* [Backlog](Backlog)
-* [Export feature](Export)
+* [Backlog](RE_Backlog)
+* [Export feature](RE_Export)
 
 ## Technical
 
-* [XProperties](XProperties)
+* [XProperties](TE_XProperties)
 * [Database Versions](Database Versions)
 
 ## Misc

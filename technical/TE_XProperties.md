@@ -73,4 +73,4 @@ class SampleView(modificationChecker: ModificationChecker, bus: EventBus) : MyVi
 The following diagram shows a conceptual design of the XProperties implementation.
 The actual implementation differs a bit and is still under ongoing development -always change a running system! ;)
 
-![XProperties Diagram](XProperties_Diagram.png)
+![XProperties_Diagram.png](https://github.com/christophpickl/gadsu/wiki/XProperties_Diagram.png "XProperties Diagram")
