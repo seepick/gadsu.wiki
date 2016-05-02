@@ -1,4 +1,41 @@
+This page contains a list of possible client properties for swing.
 
+## Usage sample
+
+UI client properties can be used to change for example the window style (for the about dialog), or to change the appearance of a search textfield.
+
+```Java
+rootPane.putClientProperty("Window.style", "small")
+textField.putClientProperty("JTextField.variant", "search")
+```
+
+## Listing generator
+
+The following code sample shows how to generate a listing of all available client properties.
+
+```Java
+fun main(args: Array<String>) {
+//    UIManager.getInstalledLookAndFeels()
+//            .forEach {
+//        UIManager.setLookAndFeel(it.className)
+
+    UIManager.setLookAndFeel(UIManager.getSystemLookAndFeelClassName())
+    printDefaults()
+}
+
+private fun printDefaults() {
+    println("Defaults for: ${UIManager.getLookAndFeel().name}")
+    val defaults = UIManager.getDefaults()
+    val defaultsOrdered = defaults.toSortedMap(Comparator<kotlin.Any> { o1, o2 -> (o1.toString()).compareTo(o2.toString()) })
+    defaultsOrdered.forEach() {
+        println("    ${it.key} = ${it.value}")
+    }
+}
+```
+
+## Full listing for windows theme
+
+```
 Defaults for: Windows
     AATextInfoPropertyKey = sun.swing.SwingUtilities2$AATextInfo@3d82c5f3
     Application.useSystemFontSettings = true
@@ -644,3 +681,4 @@ Defaults for: Windows
     window = javax.swing.plaf.ColorUIResource[r=255,g=255,b=255]
     windowBorder = javax.swing.plaf.ColorUIResource[r=100,g=100,b=100]
     windowText = javax.swing.plaf.ColorUIResource[r=0,g=0,b=0]
+```
