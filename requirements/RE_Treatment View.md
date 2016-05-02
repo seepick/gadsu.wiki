@@ -1,8 +1,4 @@
 
-
-Enhance treatment view
-============================================================
-
 See: [Issue #3](https://github.com/christophpickl/gadsu/issues/3)
 
 View Content
