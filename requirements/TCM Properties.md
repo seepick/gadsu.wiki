@@ -1,9 +1,16 @@
 
-# TODO
+TODO
+============================================================
 
 Go through 5E questions (online questionaire).
 
-# Basic Properties
+Ideas
+============================================================
+
+- ernaehrung: auch warm/kalt
+
+Basic Properties
+============================================================
 
 Enum          | Options              | Label        
 ------------- | -------------------- | -------------

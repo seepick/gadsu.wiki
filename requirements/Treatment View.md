@@ -1,21 +1,24 @@
 
 
-# Enhance treatment view
+Enhance treatment view
+============================================================
 
 See: [Issue #3](https://github.com/christophpickl/gadsu/issues/3)
 
-## View Content
-
+View Content
+------------------------------------------------------------
 The view should contain the following components:
 
 * Client descriptive panel
   * Name
   * Picture
-* Datetime picker
+* DateTime picker
+* Duration picker
 * Note textfield
 * ... TODO ...
 
-## Usability
+Usability
+------------------------------------------------------------
 
 * Which buttons?!
   * Save-and-return / Cancel-and-return / Save-only? / Cancel-only?
