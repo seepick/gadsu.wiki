@@ -8,10 +8,19 @@ The view should contain the following components:
 * Client descriptive panel
   * Name
   * Picture
-* DateTime picker
-* Duration picker
-* Note textfield
-* ... TODO ...
+* DateTime picker (date AND time)
+* Duration picker (as int in minutes)
+
+* Client Input
+  * discomforts of client ("beschwerden")
+  * feedback client afterwards
+* Treatment Retro
+  * what has been done in treatment
+  * my impression afterwards (abnormalities)
+  * ideas for next treatment
+* homework/recommendations for the client
+
+* General notes textfield
 
 Usability
 ------------------------------------------------------------
