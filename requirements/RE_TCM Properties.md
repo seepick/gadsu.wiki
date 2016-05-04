@@ -2,12 +2,15 @@
 TODO
 ============================================================
 
-Go through 5E questions (online questionaire).
+* Go through 5E questions (online questionaire)
+* See dropbox files
 
 Ideas
 ============================================================
 
 - ernaehrung: auch warm/kalt
+- manche sachen im formular kann man nicht nur ja/nein beantworten, sondern auch "vielleicht"
+- das mit meridian-auffaelligkeiten ist super die liste (kyo-jitsu)
 
 Basic Properties
 ============================================================

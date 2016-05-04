@@ -10,12 +10,17 @@ Content
 ------------------------------------------------------------
 
 * Basic properties
-  * Contact data does not need to be included (be aware of data privacy!)
-  * TCM Data needs to be shortened somehow...
+  * Contact data does not need to be included (be aware of data privacy! maybe just first name)
+  * TCM Data needs to be shortened somehow... see CPropsComposer
 * Picture (if available)
 * Summary of each treatment
-  * Title: Number displayed big, date right next to it and duration
-  * ... more fields ...
+  * Title: Number displayed big
+  * date right next to it
+  * and duration
+  * about client
+  * about treatment
+  * about homework
+  * note
 
 
 Multi Protocol
@@ -55,3 +60,10 @@ A common wizard which assists in generating a report.
 * fine-grain select/deselect clients/treatments
 * Actions: preview, save, print document
 * (reprint old protocols? or maybe some simple management view to CRUD the persisted data)
+
+* show progress dialog and run background swing worker
+* save file validate proper save target
+
+CPropsComposer
+============================================================
+This unit can compose a natural description (plain sentences) constructed based on the checked TCM fields.
