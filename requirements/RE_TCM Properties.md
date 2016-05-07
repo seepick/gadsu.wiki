@@ -4,6 +4,8 @@ TODO
 
 * Go through 5E questions (online questionaire)
 * See dropbox files
+* Kondition? YY; Konstitution? YY
+
 
 Ideas
 ============================================================
@@ -18,18 +20,21 @@ Basic Properties
 Strings
 ------------------------------------------------------------
 
-Key   | Label              | Lines | Description
------ | ------------------ | ----- | -----------
-        | Krankengeschichte  |     3 | Genaue Beschreibung der Beschwerden, erstes Auftreten, Häu gkeit, Intensität, möglicher Auslöser (Stress, Ernährung, einschneidende Lebensänderungen), Operationen, Verletzungen
-        | Zusaetzliche Therapien  |     1 |
-        | Medikamente  |     1 | 
-        | Ziele |     1 | Wünsche, Erwartungen, persönliche Ziele
-        | Hobbys |     1 | Für was kann ich mich begeistern?
-TemperatureColdLocation(1) | 1 | Wo ist mir meist kalt? 
-MenstruationTimes(2) | 1 | Zyklusdauer: Intervall und Dauer
+Key                 | Label                    | Lines | Description
+------------------- | ------------------------ | ----- | -----------
+MedicalHistory      | Krankengeschichte        |     3 | Genaue Beschreibung der Beschwerden, erstes Auftreten, Häu gkeit, Intensität, möglicher Auslöser (Stress, Ernährung, einschneidende Lebensänderungen), Operationen, Verletzungen
+AdditionalTherapies | Zusaetzliche Therapien   |     1 |
+Medicine            | Medikamente              |     1 | 
+Expectations        | Ziele                    |     1 | Wünsche, Erwartungen, persönliche Ziele
+Hobbies             | Hobbys                   |     1 | Für was kann ich mich begeistern?
+TemperatureColdLocation(1) | Wo ist mir kalt?  |     1 | Zusaetzlich zu "FeelCold"
+MenstruationTimes(2) | Zyklusdauer             |     1 | Intervall und Dauer
 
 Structs
 ------------------------------------------------------------
+
+Types:
+* Auffaellige Meridian ( kyo: Bool, jitsu: Bool )
 
 Key      | Type 
 -------- | -------- 
@@ -38,8 +43,6 @@ LargeInt | Meridian
 ...      | 
 RenMai   | 
 DuMai    | Meridian
-
-Meridian ( kyo: Bool, jitsu: Bool )
 
 
 Enums
@@ -75,51 +78,48 @@ Temperature(1)|                      | Temperaturverhalten
               | SweatDuringNight     | Nachtschweiß
               | SweatWhenStressed    | Bei Stress
 Menstruation(2)|                     | Zyklus
-              |                      | Kraeftig
-              |                      | Schwach
-              |                      | Blut dunkel
-              |                      | Blut hell, duenn
-              |                      | Vorzeichen davor/PMS
-              |                      | Pille, Hormonelle Verhuetung
-              |                      | Wechseljahre
-              |                      | Operationen
+              | Strong               | Kraeftig
+              | Little               | Schwach
+              | BloodDark            | Blut dunkel
+              | BloodBright          | Blut hell, duenn
+              | PMS                  | Vorzeichen davor/PMS
+              | Pill                 | Pille, Hormonelle Verhuetung
+              | Menopause            | Wechseljahre
+              | Operations           | Operationen
 Tongue        |                      | Zungendiagnose
-              |                      | Dick
-              |                      | Duenn
-              |                      | Lang
-              |                      | Kurz
-              |                      | Geschwollen
-              |                      | Rot
-              |                      | Hell, blass
-              |                      | gelber Belage
-              |                      | weisser Belag
-              |                      | Zahnabdruecke
-              |                      | trocken
-              |                      | feucht
+              | Thick                | Dick
+              | Thin                 | Duenn
+              | Long                 | Lang
+              | Short                | Kurz
+              | Swollen              | Geschwollen
+              | Red                  | Rot
+              | Bright               | Hell, blass
+              | YellowFilm           | gelber Belage
+              | WhiteFilm            | weisser Belag
+              | TeethImprints        | Zahnabdruecke
+              | Dry                  | trocken
+              | Wet                  | feucht
 Pulse         |                      | Pulsdiagnose
-              |                      | oberflaechlich
-              |                      | tief
-              |                      | schnell
-              |                      | langsam
-              |                      | voll
-              |                      | leer
+              | Superficial          | oberflaechlich
+              | Deep                 | tief
+              | Fast                 | schnell
+              | Slow                 | langsam
+              | Full                 | voll
+              | Empty                | leer
 ChiLocation   |                      | Energiekonzentration, Chi Status
-              |                      | oben
-              |                      | unten
-              |                      | leicht
-              |                      | schwer
-              |                      | nach aussen
-              |                      | nach innen
+              | Top                  | oben
+              | Bottom               | unten
+              | Weak                 | leicht
+              | Strong               | schwer
+              | Outside              | nach aussen
+              | Inside               | nach innen
 BodyConception |                     | Koerperbild
-              |                      | Gewebe fest
-              |                      | Gewebe weich
-              |                      | muskuloes
-              |                      | zart
-              |                      | massig
-              |                      | schlank
-              |                      | Gelenke steif
-              |                      | Gelenke flexibel
+              | TissueTight          | Gewebe fest
+              | TissueSoft           | Gewebe weich
+              | Muscular             | muskuloes
+              | Gentle               | zart
+              | Fat                  | massig
+              | Slim                 | schlank
+              | JointsStiff          | Gelenke steif
+              | JointsFlexible       | Gelenke flexibel
 
-
-Kondition? YY
-Konstitution? YY
