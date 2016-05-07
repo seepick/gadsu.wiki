@@ -22,11 +22,12 @@ The view should contain the following components:
   * feedback client afterwards
 * Treatment Retro
   * what has been done in treatment
-  * my impression afterwards (abnormalities)
+  * my impression afterwards (abnormalities, changes: Veränderungen beim Klienten, Veränderungen in der Behandlungsstrategie, Veränderungen bei den Hausübungen)
   * ideas for next treatment
 * homework/recommendations for the client
 
 * General notes textfield
+
 
 Ideas
 ------------------------------------------------------------

@@ -15,13 +15,43 @@ Ideas
 Basic Properties
 ============================================================
 
-Enum          | Options              | Label        
+Strings
+------------------------------------------------------------
+
+Key   | Label              | Lines | Description
+----- | ------------------ | ----- | -----------
+        | Krankengeschichte  |     3 | Genaue Beschreibung der Beschwerden, erstes Auftreten, Häu gkeit, Intensität, möglicher Auslöser (Stress, Ernährung, einschneidende Lebensänderungen), Operationen, Verletzungen
+        | Zusaetzliche Therapien  |     1 |
+        | Medikamente  |     1 | 
+        | Ziele |     1 | Wünsche, Erwartungen, persönliche Ziele
+        | Hobbys |     1 | Für was kann ich mich begeistern?
+TemperatureColdLocation(1) | 1 | Wo ist mir meist kalt? 
+MenstruationTimes(2) | 1 | Zyklusdauer: Intervall und Dauer
+
+Structs
+------------------------------------------------------------
+
+Key      | Type 
+-------- | -------- 
+Lungs    | Meridian  
+LargeInt | Meridian 
+...      | 
+RenMai   | 
+DuMai    | Meridian
+
+Meridian ( kyo: Bool, jitsu: Bool )
+
+
+Enums
+------------------------------------------------------------
+
+Key           | Options              | Label        
 ------------- | -------------------- | -------------
 Sleep         |                      | Schlafverhalten
-              | NeedMuch             | Brauche viel Schlaf
               | NeedLess             | Brauche wenig Schlaf
-              | ProblemsWakeUp       | Probleme beim Aufwachen
+              | NeedMuch             | Brauche viel Schlaf
               | ProblemsFallAsleep   | Probleme beim Einschlafen
+              | ProblemsSleepThrough | Probleme beim Durchschlafen
               | TiredMorning         | Morgensmüdigkeit
               | TiredDuringDay       | Tagesmüdigkeit
 Hungry        |                      | Essverhalten/Verdauung
@@ -37,16 +67,59 @@ Taste         |                      | Geschmack
               | Sour                 | sauer
               | Hot                  | scharf
               | Bitter               | bitter
-Temperatur(1) |                      | Temperaturverhalten
+Temperature(1)|                      | Temperaturverhalten
               | FeelWarm             | Meist warm
-              | FeelCold             | Meist kalt
+              | FeelCold(1)          | Meist kalt
               | SweatEasily          | Schwitze leicht
               | SweatRarely          | Schwitze selten
               | SweatDuringNight     | Nachtschweiß
-              | SweatWhenStressed    | schnell bei Stress
-Tongue |   | Zungendiagnose
-       | X | X
-Pulse  |   | Pulsdiagnose
-       | X | X
+              | SweatWhenStressed    | Bei Stress
+Menstruation(2)|                     | Zyklus
+              |                      | Kraeftig
+              |                      | Schwach
+              |                      | Blut dunkel
+              |                      | Blut hell, duenn
+              |                      | Vorzeichen davor/PMS
+              |                      | Pille, Hormonelle Verhuetung
+              |                      | Wechseljahre
+              |                      | Operationen
+Tongue        |                      | Zungendiagnose
+              |                      | Dick
+              |                      | Duenn
+              |                      | Lang
+              |                      | Kurz
+              |                      | Geschwollen
+              |                      | Rot
+              |                      | Hell, blass
+              |                      | gelber Belage
+              |                      | weisser Belag
+              |                      | Zahnabdruecke
+              |                      | trocken
+              |                      | feucht
+Pulse         |                      | Pulsdiagnose
+              |                      | oberflaechlich
+              |                      | tief
+              |                      | schnell
+              |                      | langsam
+              |                      | voll
+              |                      | leer
+ChiLocation   |                      | Energiekonzentration, Chi Status
+              |                      | oben
+              |                      | unten
+              |                      | leicht
+              |                      | schwer
+              |                      | nach aussen
+              |                      | nach innen
+BodyConception |                     | Koerperbild
+              |                      | Gewebe fest
+              |                      | Gewebe weich
+              |                      | muskuloes
+              |                      | zart
+              |                      | massig
+              |                      | schlank
+              |                      | Gelenke steif
+              |                      | Gelenke flexibel
 
-(1) ... wenn kalt, wo? das als string xprop abbilden
+
+Kondition? YY
+Konstitution? YY
