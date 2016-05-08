@@ -10,10 +10,11 @@ Content
 ------------------------------------------------------------
 
 * Basic properties
-  * Contact data does not need to be included (be aware of data privacy! maybe just first name)
-  * TCM Data needs to be shortened somehow... see CPropsComposer
-* Picture (if available)
-* Summary of each treatment
+  * Name (maybe just first name)
+  * Contact data does not need to be included (be aware of data privacy!)
+  * TCM Data needs to be shortened... see CPropsComposer
+  * Picture (if available)
+* Summary for each treatment
   * Title: Number displayed big
   * date right next to it
   * and duration
@@ -28,7 +29,7 @@ Multi Protocol
 
 Aka "sammelprotokoll"'s purpose is to be used for your Shiatsu school, as after each year one has to prove that a certain amount of work has been, due to legal obligation.
 
-It is an extension of the **Single Protocol** but with multiple clients and additional pages.
+It is an extension of the **Single Protocol** but with multiple clients and additional pages. If there is a conflict between single and multi protocol concerning how to display the fields, the multi protocol usually wins, as its relevance is higher (it represents an official document delivered to outsiders).
 
 Content
 ------------------------------------------------------------
@@ -39,7 +40,9 @@ Content
   * Date of generation
   * Author (customizable via preferences)
 * Intro Page
+  * Custom note (something you have to say about your experience and stuff for the treatments in this multi protocol; entered in wizard)
 * Protocol 1-n Pages
+  * 1:1 reused protocol reports
 
 Persistence
 ------------------------------------------------------------
