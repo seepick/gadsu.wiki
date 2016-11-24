@@ -144,6 +144,9 @@
     * probleme durchschlafen, einschlafen
     * morgen-, tagesmuedigkeit
     * traeumen
+* sexualverhalten
+    * libido (rigide)
+    * un/erfuellt, uebermaessig
 
 ### Abschluss
 
