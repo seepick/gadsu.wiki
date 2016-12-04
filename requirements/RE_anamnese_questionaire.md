@@ -89,7 +89,7 @@
 
 * charakterzuege
 * vorherrschende emotionen (5E)
-* energiezustand: kraeftig, schlapp (1-10 werten lassen
+* energiezustand: kraeftig, schlapp (1-10 werten lassen)
 * temperatur empfinden
     * mir ist meist warm/kalt
     * wenn kalt: wo (fuesse, haende, kopf, brust)
