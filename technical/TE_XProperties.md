@@ -21,7 +21,7 @@ programmatically accessable (list of, find by key).
 
 This is a sample of how the implementation works right, it could be improved a bit though.
 
-```Java
+```Kotlin
 object XProps : XPropsFinder by XPropsFactory {
 
     private val eager_sleep = SleepOpts.TiredInEvening
@@ -41,7 +41,7 @@ object XProps : XPropsFinder by XPropsFactory {
 
 A custom renderer
 
-```Java
+```Kotlin
 class SampleView(modificationChecker: ModificationChecker, bus: EventBus) : MyView {
 
     private val fields = Fields<Client>(modificationChecker)
