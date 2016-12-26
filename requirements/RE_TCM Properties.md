@@ -48,6 +48,8 @@ DuMai    | Meridian
 Enums
 ------------------------------------------------------------
 
+OUTDATED!
+
 Key           | Options              | Label        
 ------------- | -------------------- | -------------
 Sleep         |                      | Schlafverhalten
@@ -64,7 +66,7 @@ Hungry        |                      | Essverhalten/Verdauung
               | DigestionFast        | Verdauung schnell
               | StoolHard            | Stuhl geformt, hart
               | StoolSoft            | Stuhl ungeformt, weich
-Taste         |                      | Geschmack
+Digestion         |                      | Geschmack
               | Sweet                | süß
               | Salty                | salzig
               | Sour                 | sauer
@@ -98,7 +100,7 @@ First Impression |                   | Erster Eindruck
               | RedSpots             | Rote Flecken
               | BehaveCalm           | Verhalten ruhig
               | BehaveNervous        | Verhalten nervös
-ChiLocation   |                      | Energiekonzentration, Chi Status
+ChiStatus     |                      | Energiekonzentration, Chi Status
               | Top                  | oben
               | Bottom               | unten
               | Weak                 | leicht
