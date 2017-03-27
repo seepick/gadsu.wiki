@@ -1,7 +1,34 @@
-wizard to define:
-- possible dates
-- invitees
-- some descriptive text (welcome mail or tha-like)
+# Doodle Integration
+
+the very same window is used for creating doodles, and inviting to (existing) doodles.
+
+ad inviting people (while creating or afterwards) lists people smartly: based on treatment bar (days, inferred by client cat.)
+
+all data is stored in local DB (doodle poll, invited clients)
+
+window listing all doodle polls so far (dig deep view?); at least required to resend invitations.
+
+## Preferences
+
+* doodle api key
+* gcal calender name (gadsu_poll)
+* doodle invitation mail - subject & body (same as for gcal sync, use freemarker)
+
+## Flow
+
+* hit menu bar item "Create Doodle"
+    * requires proper preferences set
+* hit scan button -> lists found calender entries
+* enter doodle poll name (stored semi-persistently in "recent fields" ... could be inferred: "17/3/1")
+* enter doodle poll description (stored semi-persistently in "recent fields")
+* // common doodle settings are set statically in code (hidden poll, limit option to 1)
+
+optional invite (placed in window seperately down below; only enabled if gmail configured properly):
+
+* list clients: client.contact.mail, client.wantsReceiveMails, not yet invited; sorted by treatment bar
+* hit "send" button (persist data, make impossible to send same invitation to same client)
+
+# misc
 
 which will then use doodle's API to generate events where people can register for appointments.
 
