@@ -35,3 +35,10 @@ which will then use doodle's API to generate events where people can register fo
 also creates dates in google calender.
 
 somehow figure out how confirmed dates are marked as such in google calender and then auto-import will catch them and import in gadsu.
+
+# Resources
+
+* this is all what doodle offers currently (?): http://support.doodle.com/customer/en/portal/articles/664212-doodle-wizard-api
+* hier steht, dass es sowas wie eine ReST api gibt (gab?): https://www.researchgate.net/figure/221022520_fig15_Figure-2-2-Simple-Doodle-REST-API
+* ReST api used to work (5 years ago): https://github.com/fabrik42/activedoodle/blob/master/src/activedoodle/DoodlePoll.java
+
