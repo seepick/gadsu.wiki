@@ -1,11 +1,8 @@
 
-* [8] notiz maxerl 
-    * bestimmte stellen markieren mit Xerln
-    * bedeutung: schmerzbereiche, intime stellen, aufmerksamerregendes
-
-
 Med
 ---
+* view size distribution of appointment vs treatment
+* [2] add /scripts/backup_db.sh script to mac a local copy on my machine
 * [3] client master list soll nicht horizontal scrollable sein => "Mail: max@mu ..." mit dots hinten dran abschneiden wenn zu lang
    - auch so beim namen?
 * [2] ad acupunct detector: hover tooltip popup with short description and icons (tags like quellpunkt/bo/yu)
@@ -41,9 +38,27 @@ Med
 * [1] UX: automatically scroll to far left in textfields (on update)
 * ... eh schon?! [1] add system property GADSU_DIR which changes the default ~/.gadsu/ setting
 * [1] add DB constraint that firstName+lastName combination is unique!
-* [8] AOP logging for all service + repository classes
 * [4] BUG: wenn aenderung verwerfen, treatment list ist leer!
 * [4] BUG: treatment list selection onNew
 * [4] cancel button for async dialog
 * [4] WebLatestVersionFetcher return withTimeout(CONNECTION_TIMEOUT) {
 * @BackupModule: BackupAssist(GADSU_DATABASE_DIRECTORY) ... GADSU_DATABASE_DIRECTORY is WRONG! see PersistenceModule, as it could be different (set via CLI args)
+* ad appointment:
+    * cleanup window form
+    * start end time in separate row; check if end > start; bigger
+    * center window on show
+* @backup
+    * zielordner auswaehlen (sollte nicht dort liegen, wo ~/.gadsu liegt!
+    * in preferences (anklickbaren a la reveal folder) pfad zum backup ordner + "backup now" button
+    * store backups in greater interval (weekly, last 10, ... lets see how big such a file can get) => @TEST create load test infra!
+* enhance window descriptor: make reusable for others; remember by display
+* @acupuncture
+    - cancel search with ESC, else hide window on ESC
+    - tree node view component, wo man jeden meridian einzeln auf/zuklappen (klick auf meridian oeffnet uebersicht)
+* testdata creator
+  - 100 clients
+  - random 0-30 treatments
+  - random 0-4 appointments
+  - 70% hat bilder
+  - 50% male/female
+  - birthday sodass alter 20-60 jahre
