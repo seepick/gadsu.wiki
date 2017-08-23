@@ -1,5 +1,22 @@
 Welcome to the gadsu wiki!
 
+# Build commands
+
+Run all tests:
+
+    ./gradlew test testUi
+
+Build a single, executable JAR:
+
+    ./gradlew fatJar
+
+Create a MacOS specific APP or DMG file:
+
+    ./gradlew createApp -Dgadsu.enableMacBundle=true
+    ./gradlew createDmg -Dgadsu.enableMacBundle=true
+
+
+
 # Links
 
 ## Requirements
