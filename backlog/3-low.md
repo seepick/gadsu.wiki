@@ -2,7 +2,8 @@
 
 Low
 ---
-* ChangesChecker it would be nicer to continue after saving, but this is somehow complicated because of the EventBus which works asynchronously
+* [1] @appointments: als tooltip when hovered, dann die notiz anzeigen (falls vorhanden)
+* (2) wenn exception geworfen, dann im error dialog nicht nur URL anklickbar zu github issue, sondern auch log file direkt aufmachen (zb unter macos "open xxx")
 * rich text editor: incorporate html editor from http://memoranda.sourceforge.net
 * [2] investigate/use https://github.com/kotlin-projects/kotlin-swing
 - [4] TECH: warum ist im database.log ganz viel disconnects?! logged der tatsaechlich jeden app startup mit? kann man das sauberer/besser machen?!
@@ -31,3 +32,13 @@ Low
 * nice mac DMG window (background image)
 * @auto updater: if on mac, suggest to download DMG not JAR (check for windows as well)
 * BUG: internet connection check at startup false negatives!
+* testdata creator
+  - 100 clients
+  - random 0-30 treatments
+  - random 0-4 appointments
+  - 70% hat bilder
+  - 50% male/female
+  - birthday sodass alter 20-60 jahre
+--- @TECH maybe split into several gradle modules? (speed things up)
+--- @TECH DMG with Applications alias
+--- @TECH [1] LOG should be a rolling file appender! (currently one big, exploding file with 10MB after several months only)
