@@ -52,6 +52,8 @@ Protocol
 
 Luxury
 ------------------------------------------------------------
+* erinnerungsmail, kurz vorm treatment mail ausschicken (nur wenn client danach explizit fragt)
+* in prefs einstellbar ob visible J/N: treatment goal, donation, category
 * java help system: missuse as TCM help system
 * schummler erstellen: vorbereitung und durchfuehrung (fenster lueften, wohnung zeigen, aufklaeren)
 * fulltext search

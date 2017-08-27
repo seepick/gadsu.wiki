@@ -9,3 +9,5 @@ High
     * bestimmte stellen markieren mit Xerln
     * bedeutung: schmerzbereiche, intime stellen, aufmerksamerregendes
 * [4] zungen/puls props mit kuerzel versehen, dieses in UI zusaetzlich rendern, auf schummelzettel drucken, auf protokoll nur kuerzel vermerken
+* deprecated stuff (kpot) rausziehen
+* IDEA dialog fenster: 5 letzten treatments (click open client / treatment), 5 naechsten appointments (click open client; open gcal event in browser)
