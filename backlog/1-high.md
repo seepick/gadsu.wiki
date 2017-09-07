@@ -27,5 +27,5 @@ High
 ## Tech
 
 * deprecated stuff (kpot) rausziehen
-* (2) add /scripts/backup_db.sh script to mac a local copy on my machine
+* (2) add /bin/backup_db.sh script to mac a local copy on my machine
 * (2) SQL skript schreiben um zu schauen welche klienten gender = UNKNOWN (evtl mit startAction, wo man SQL skript uebergibt)
