@@ -1,3 +1,27 @@
+RENE
+------------------------------------------------------------
+! [2] BACK button in treatment view hervorheben => links unterhalb meridian selector grosses pfeilchen nach links rendern
+! [3] bei treatment prev/next button => "2 von 9" rendern
+! acupoints db bissi higher ranken (minimal set finishen)
+! groesseres bild vom client schon auf hauptseite (evtl mit klick drauf in simple popup; ebenso auf treatment view bzw UEBERALL wo man das foto sieht)
+! hat versucht bei blut puls den "0" zu selektieren, damit hats zu nix gfuehrt! weil onFocus schon alles vorselektiert :(
+! UJE: wenn in treatment view, hat versucht zu schliessen, und hat app beendet => wollte nicht!! => sollte evtl nur zurueck navigieren, wie erwartet?!
+- CTRL+B in menu bar
+-  menu item "Ansicht" bietet immer alle globalen navigations aktionen; zb in treatment view, zurueck navigieren zu main/client view
+!! BUG: gcal sync funkt nicht, window dahinter
+! higher prio fuer treatment table renderer (icons von meridiane, dyntreat ergebnisse)
+! wenn neuen klient anlegen, dann "assistent tab" ist disabled (erst wenn yetPersisted enablen)
+! mails empfangen checkbox rechts neben mail adresse rendern, in selbe zeile
+-- ad website:
+	* sagen dass man JAVA braucht
+	* feature liste ueberarbeiten, vereinfachen, nur eine sektion auch fuer roadmap
+-- [2] eigene website machen
+WIN REMARKS
+* allgemein bg ist total weiss => soll grau sein
+-- breite verschieben von klientliste
+- window icon sind default ones (zb about)
+-- dragndrop versucht bei meridian selector
+// rene hat XLS mit akupunkturpunkte
 
 
 Test
