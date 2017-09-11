@@ -28,7 +28,7 @@ Low
 * konkurrenz analyse
   * http://www.clinicsense.com/tour/
   * http://www.bodyworkbuddy.com/
-
+* recognize "bl1" => autocorrect to "Bl1"
 * nice mac DMG window (background image)
 * @auto updater: if on mac, suggest to download DMG not JAR (check for windows as well)
 * BUG: internet connection check at startup false negatives!
@@ -42,3 +42,23 @@ Low
 --- @TECH maybe split into several gradle modules? (speed things up)
 --- @TECH DMG with Applications alias
 --- @TECH [1] LOG should be a rolling file appender! (currently one big, exploding file with 10MB after several months only)
+
+
+
+... code generator a big object containing all symptoms (as references!) in flat structure based on original datastructure, to simplify auto completion
+object Symptom {
+    val KeinSchwitzen = Schweiss.find("KeinSchwitzen")
+}
+val Schweiss = symptomGroup("Schweiss") {
+  symptom("Schwitzen")
+  symptom("KeinSchwitzen") {
+    containsSymptom("Schwitzen", ...)
+  }
+  symptom("TrockenerHals") {
+    exoFactor = ExoFactor.Trockenheit
+    leitsymptomFor = Zang.Lung
+    yy = Yin
+    substanzBetroffen = Blut
+  }
+  // (betroffenes) koerperteil enum?
+}
