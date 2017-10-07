@@ -1,3 +1,14 @@
+# Requirements of Scheduling
+
+As doodle does not provide an API (anymore), we need to have at least the following:
+
+* ! anonymous participants (no registration needed)
+* ! hidden choices
+* ! single choice only (each participant makes 1 + each option only for 1 participant)
+* - gmail integration
+* - send invitations via mail
+
+
 # Doodle Integration
 
 the very same window is used for creating doodles, and inviting to (existing) doodles.
